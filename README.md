@@ -4,7 +4,7 @@
 
 AI-assisted. Compiler-guaranteed. No black boxes.
 
-MIT License for examples • SQLazy application is proprietary
+MIT license for skills and examples • SQLazy application is proprietary
 
 ---
 
@@ -98,7 +98,7 @@ No more rewriting queries for different SQL dialects.
 
 ### 🤖 AI-Assisted, Human-Verified
 
-LLMs help you:
+AI help you:
 
 - rewrite messy natural language into SQLazy steps  
 - decompose complex requirements into workflows  
@@ -361,12 +361,12 @@ Complex summarization patterns that require stateful calculations across rows.
 * Step debugging
 * Cross-database SQL generation
 * Recursive queries
+* Fully automatic workflow generation from plain English
 * MySQL / PostgreSQL / Oracle / Snowflake / BigQuery / MS SQL Server / DuckDB / Hive / SparkSQL / DAMENG / ClickHouse / DORIS / KingBase / OPENGAUSS / OceanBase_MySQL / OceanBase_Oracle / PolarDB_PostgreSQL support
 
 ### Coming soon
 
 * PolarDB_Oracle / PolarDB_Mysql support
-* Fully automatic workflow generation from plain English
 
 ### Not planned short-term
 
