@@ -98,7 +98,7 @@ No more rewriting queries for different SQL dialects.
 
 ### 🤖 AI-Assisted, Human-Verified
 
-AI help you:
+AI helps you:
 
 - rewrite messy natural language into SQLazy steps  
 - decompose complex requirements into workflows  
