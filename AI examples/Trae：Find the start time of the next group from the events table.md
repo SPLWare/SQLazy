@@ -42,7 +42,7 @@ The last group has value 1 and contains only the last record; it is merged into 
 
 ### Agent prompt
 
-Install SQLazy’s SKILL（downland from https://www.sqlazy.com )in Trae, then enter command:
+Install SQLazy’s SKILL（downland from https://www.sqlazy.com  )in Trae, then enter command:
 
 ```
 sqlazy-planning 
