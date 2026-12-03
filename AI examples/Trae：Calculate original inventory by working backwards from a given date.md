@@ -179,4 +179,4 @@ ORDER BY
 
  **SQLazy Online Experience:**[sqlazy.com](https://sqlazy.com/) (free, no registration required)
 
- ***SQLazy Repository: ***[github.com/SPLWare/SQLazy](https://github.com/SPLWare/SQLazy)
+ **SQLazy Repository: **[github.com/SPLWare/SQLazy](https://github.com/SPLWare/SQLazy)
