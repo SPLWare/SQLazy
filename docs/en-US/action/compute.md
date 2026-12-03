@@ -28,8 +28,8 @@ SQLazy: compute sum, Amount*0.1, as Reward; partition ClientID
 
 Parameter: **<formula>**
 Usually an expression based on one or more fields, also allowing special expressions like constants and null values. Required parameter; expression type; parameter name must be omitted.
-> Example: calculate the target amount for Order_example_table using the expression "if ((OrderDate_year=2022 and OrderDate_month=3) then Amount*1.1)".
-SQLazy: compute (if ((OrderDate_year=2022 and OrderDate_month=3) then Amount*1.1)) , as TargetAmount
+> Example: calculate the target amount for Order_example_table using the expression "if((OrderDate_year=2022 and OrderDate_month=3) then Amount*1.1)".
+SQLazy: compute (if((OrderDate_year=2022 and OrderDate_month=3) then Amount*1.1)) , as TargetAmount
 Parameter: **[with]**
 When the [summary] value is "concat", this parameter specifies the delimiter (string) used for concatenation. Optional parameter, default is empty string ""; string type; parameter name cannot be omitted, parameter value cannot be omitted. Note, this parameter is only needed when [summary] is concat; other enum values do not need this parameter.
  > Example: Partition Order_example_table by SellerId, concatenate the Client field with a comma into a large string, name the new column "ClientList"
