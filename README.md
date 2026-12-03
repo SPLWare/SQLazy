@@ -235,14 +235,6 @@ Features:
 
 ---
 
-## Real-World Example Library
-
-We collected real SQL problems from the Internet and solved them step-by-step with SQLazy.
-These examples show how complex analytical queries can be expressed as clear, auditable workflows.
-
-Explore the examples by real analytics scenarios:
-
----
 
 ### 📈 Consecutive Trends & Streak Analysis
 Detect continuous patterns in time-series data – one of the hardest problems to solve with standard SQL.
