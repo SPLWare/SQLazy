@@ -43,7 +43,7 @@ The two intervals of account B overlap, so they merge into 2019-06-25 through 20
 
 ### Agent prompt
 
-Install SQLazy’s SKILL（downland from https://www.sqlazy.com）in Trae, then enter command:
+Install SQLazy’s SKILL（downland from https://www.sqlazy.com） in Trae, then enter command:
 
 ```
 sqlazy-planning 
