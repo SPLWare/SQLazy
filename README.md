@@ -244,11 +244,11 @@ Features:
 * Cross-database SQL generation
 * Recursive queries
 * Fully automatic workflow generation from plain English
-* MySQL / PostgreSQL / Oracle / Snowflake / BigQuery / MS SQL Server / DuckDB / Hive / SparkSQL / DAMENG / ClickHouse / DORIS / KingBase / OPENGAUSS / OceanBase_MySQL / OceanBase_Oracle / PolarDB_PostgreSQL support
+* MySQL / PostgreSQL / Oracle / Snowflake / BigQuery / MS SQL Server / DuckDB / Hive / SparkSQL / DAMENG / ClickHouse / DORIS / KingBase / OPENGAUSS / OceanBase_MySQL / OceanBase_Oracle / PolarDB_PostgreSQL / PolarDB_Mysql support
 
 ### Coming soon
 
-* PolarDB_Oracle / PolarDB_Mysql support
+* PolarDB_Oracle support
 
 ### Not planned short-term
 
