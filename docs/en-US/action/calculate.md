@@ -6,5 +6,7 @@ An expression that evaluates to a simple data type (including constants). Requir
 SQLazy: calculate 3+10-5
 > Example: define the value of a date constant
 SQLazy: calculate 2024-01-03
-> Example: use code 301 to look up the corresponding amount in the order_example_table
-SQLazy: calculate (order_example_table code_find 301)
+> Example: compute a value with a function, e.g. the length of a string
+SQLazy: calculate (len("abc"))
+> Example: compute the highest salary in the employee table (note the outer calculate is the action and the inner calc is the function; they are different things with different names)
+SQLazy: calculate (employee_table calc salary, max)

@@ -77,7 +77,6 @@ In the above code, "Action1" is the action name (this action does not actually e
 **decode** Convert a value into the corresponding value of a key-value list.
 **exists** Determine whether a table contains a record satisfying a condition.
 **calc** Compute a value over a table, optionally aggregated and filtered by a condition. Note: this function shares its name with the calculate action, but they are different. The action is a statement of its own that directly computes a value of a simple data type, written "calculate <expression>", and it does not target any table; this function is a function inside an expression and must take a table as its object parameter, written "(<table> calc <expression> ...)", computing a value or aggregation over that table. Never confuse the two.
-**code_find** For a key-value or code-value structured table, use a piece of data to match the first field (code field) of the table, and return the second field (value field) of the matching record.
 **mod** Remainder/modulo: constrain the dividend within the range of the divisor, i.e., compute the remainder using the dividend and divisor. The dividend and divisor can be real numbers.
 **round** Round a value to a specified number of digits.
 **floor** Round down to a specified number of digits, discarding the remainder without carrying.
