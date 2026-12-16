@@ -11,19 +11,33 @@ Turn legacy logic that is hard to read, change and move into organizational asse
 *Click an item to jump*
 
 [✓ One-page conclusion: assetization = understandable + transferable + maintainable](#one-page-conclusion)
+
 [01 Legacy SQL: debt that is hard to read, change and move](#01-the-problem)
+
 [02 What assetization means: understandable + transferable + maintainable](#02-content-and-meaning)
+
 [03 Where the effort is: SQL and stored procedure migration - complex SQL is the hard part](#03-where-the-effort-is)
+
 [04 Two conventional approaches: direct AI translation and document intermediary, neither escapes comprehension debt](#04-two-conventional-approaches)
+
 [05 The core idea: confine AI nondeterminism to the narrow gate of reverse translation](#05-the-core-idea)
+
 [06 Plain language + steps: one spec, readable for people and friendly to AI](#06-the-sqlazy-style)
+
 [07 Debuggability: run any step on its own and inspect intermediate results](#07-sqlazy-capabilities)
+
 [08 SQL dialect adaptation: audit the logic once](#08-sql-migration)
+
 [09 Legacy SQL example and closed loop: compare and sign off first, then compile](#09-legacy-sql-example-and-closed-loop)
+
 [10 Both conventional approaches only relocate comprehension debt: verify on every change](#10-approach-comparison)
+
 [11 Stored procedure migration (part 1): give up two capabilities, rewrite only the computation](#11-stored-procedure-migration-part-1)
+
 [12 Stored procedure migration (part 2): the SPL host recovers both capabilities and enables hot swap](#12-stored-procedure-migration-part-2)
+
 [END Conclusion: toolchain, rollout path and next steps](#conclusion)
+
 
 ## One-page conclusion
 
