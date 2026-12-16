@@ -367,8 +367,6 @@ SQLazy already supports complex analytical scenarios, including:
 - advanced aggregations  
 - time-series and sessionization logic  
 
-Recursive queries are not yet supported but are on the roadmap.
-
 For extremely complex scenarios, the Desktop IDE can also generate **SPL code** as an alternative.
 
 
