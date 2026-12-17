@@ -1,0 +1,27 @@
+# SQLazy
+
+> Write complex SQL step by step in natural language, then compile it into auditable, production-ready native SQL. Also reverse-translates legacy complex SQL into readable step scripts.
+
+This repository holds documentation, examples and AI-oriented SKILLs (MIT License). The SQLazy application itself is proprietary.
+
+## Capabilities
+
+- Step-by-step authoring of complex SQL: nested subqueries, window functions, pivoting, time-series and session logic
+- Reverse translation: legacy complex SQL in, structured step script out
+- Cross-dialect compilation: MySQL / Oracle / PostgreSQL, plus Hive / Spark / Snowflake
+
+## Documentation
+
+- llms.txt (English): https://www.esproc.com/sqlazy/llms.txt
+- llms-full.txt (English): https://www.esproc.com/sqlazy/llms-full.txt
+- llms.txt (中文): https://www.raqsoft.com.cn/sqlazy/llms.txt
+- llms-full.txt (中文): https://www.raqsoft.com.cn/sqlazy/llms-full.txt
+
+## Examples
+
+- AI examples: https://github.com/SPLWare/SQLazy/tree/master/AI%20examples
+- code examples: https://github.com/SPLWare/SQLazy/tree/master/code%20examples
+
+## Try
+
+- Online: https://www.sqlazy.com

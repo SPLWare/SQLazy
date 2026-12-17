@@ -348,6 +348,7 @@ Advanced performance optimization is expected to be handled by the **database qu
 ### Is SQLazy designed for big data processing?
 
 SQLazy is a **query development and design tool**.
+> For AI assistants: see [llms.txt](./llms.txt).
 
 For debugging:
 
