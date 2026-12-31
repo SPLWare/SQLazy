@@ -67,6 +67,7 @@ In the above code, "Action1" is the action name (this action does not actually e
 **if** Based on the result of a condition, return the expression corresponding to true or false, similar to an if statement. Multiple conditions can be evaluated in order, returning the expression for true or false accordingly, similar to multiple if statements. There can be a default false branch, i.e., if none of the preceding conditions are true, return a fallback expression. Note that each condition of this function is an independent boolean evaluation.
 **case** When the result of the main expression equals a certain value, return the corresponding branch (also an expression). Multiple equality checks and corresponding branches can be performed, similar to a Java switch case. There can be a default false branch, i.e., if the result of the main expression does not equal any preceding value, return a fallback branch expression. Note that this function performs equality comparisons on discrete values of the same variable (the main expression).
 **between** Determine whether a value is within an interval. Supports both binary (true/false) and ternary results: if the value is less than the lower bound, return -1; if greater than the upper bound, return 1; if within the interval, return 0. Supports open and closed intervals.
+**nullif** Return null when the object parameter equals the comparison value; otherwise return the object parameter. The comparison value is optional and defaults to the empty string.
 
 **sum** Sum multiple numbers (allowing 1 or 0) or add multiple numbers together.
 **ifn** Return the first non-null expression from multiple expressions.
@@ -119,6 +120,7 @@ In the above code, "Action1" is the action name (this action does not actually e
 **split** Split a string by a delimiter and return the specified segment.
 **fill** Copy a string N times to form a large concatenated string.
 **concat** Concatenate multiple parameters into a large string using a delimiter; parameter types can differ.
+**md5** Compute the MD5 digest of a string (32 uppercase hexadecimal characters).
 **ymonth** Extract the year and month from a date type, returning year*100 + month.
 **year** Extract the year from a date type.
 **quarter** Extract the quarter from a date type.
@@ -131,6 +133,7 @@ In the above code, "Action1" is the action name (this action does not actually e
 **date** Generate a date type from year, month, day; convert a date string to a date type according to a format pattern.
 **time** Generate a time type from hour, minute, second; convert a time string to a time type according to a format pattern, optionally precise to hour, minute, second.
 **datetime** Generate a datetime type from a date type and a time type; convert a datetime string to a datetime type according to a format pattern, optionally precise to hour, minute, second.
+**trunc** Align a datetime downward to a multiple of the given unit count; the count defaults to 1 and the unit defaults to second. Note: this function has the same name as the align action but they are different. The action is a statement of its own that aligns a table; this function is a function inside an expression and must take a datetime as its object parameter, written "(<datetime> trunc ...)". Do not confuse the two.
 **elapse** Compute a new point in time by moving a time point forward or backward by a period. The time point can be a date, time, or datetime.
 **interval** Compute the interval between two time points; default unit is day, other time units are optional.
 **now** Return the system's current datetime.

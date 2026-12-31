@@ -1,6 +1,6 @@
 ﻿### Action: sort
 **Focus Table**
-Syntax: {<expression> [direction]}  [null]
+Syntax: {<expression> [direction]}  [null] [offset] [limit]
 Parameter: **expression**
 The expression to sort by, the simplest expression is a single field. Required parameter; type is expression; parameter name must be omitted. Generally used in pairs with the "direction" parameter, meaning sorting a field in a certain direction, supporting multiple such pairs, which means sorting by multiple fields in sequence. This parameter does not support cross-row calculation and aggregation calculation, i.e., the expression cannot contain relative position calculations like F[i], F[a:b], nor aggregate calculations like sum, average of a set.
 Parameter: **direction**
@@ -20,3 +20,20 @@ When sorting, you can choose to place null values at the front or back. Optional
 - last means placing null values last
 > Example: sort Order_example_table by ClientID, place null ClientID last
 SQLazy: sort ClientID; null last
+Parameter: **offset**
+Skip the specified number of records before returning. Optional parameter; type is expression/integer; parameter name cannot be omitted, parameter value cannot be omitted; default 0.
+> Example: sort Sales_example_table by Amount ascending, skipping the first record when returning.
+SQLazy: sort Amount; offset 1
+Result:
+SalesID	DeptID	Salesperson	Amount
+1	10	Zhang San	100
+2	10	Li Si	150
+3	20	Wang Wu	200
+Parameter: **limit**
+After skipping, take the first N records. Optional parameter; type is expression/integer; parameter name cannot be omitted, parameter value cannot be omitted.
+> Example: sort Sales_example_table by Amount ascending, and take the first 2 records.
+SQLazy: sort Amount; limit 2
+Result:
+SalesID	DeptID	Salesperson	Amount
+4	30	Zhao Liu	50
+1	10	Zhang San	100

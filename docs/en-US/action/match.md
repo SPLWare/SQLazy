@@ -20,7 +20,7 @@ Partial SQLazy code: match department_number; with department_table…	// This e
 
 Parameter: **join_column_name**
 
-One or more fields in the right table used for matching. Optional parameter; omitting the parameter value means the value is the primary key; type is a field identifier or a set of field identifiers; the parameter name must be omitted.
+One or more fields in the right table used for matching. Optional parameter; omitting the parameter value means the value is the primary key; type is a field identifier or a set of field identifiers; the parameter name must be omitted. A warning is issued when the types or dimensions of the join column and the base column do not match, and also when both sides lack a primary key.
 
 > Through the department number field, filter the employee table to keep records that can be matched with the department table.
 

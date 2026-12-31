@@ -11,7 +11,7 @@ The right table to be joined to the left table. Required parameter; type is a ta
 > Partial SQLazy code: join department_number; with department_table…
 
 Parameter: **join_column_name**
-One or more fields in the right table used for the join. Required parameter; omitting the parameter value means the value is the primary key of the right table; type is a field identifier or a set of field identifiers; the parameter name must be omitted.
+One or more fields in the right table used for the join. Required parameter; omitting the parameter value means the value is the primary key of the right table; type is a field identifier or a set of field identifiers; the parameter name must be omitted. A warning is issued when the types or dimensions of the join column and the base column do not match, and also when both sides lack a primary key.
 > Partial SQLazy code: join department_number; with department_table; department_number…
 
 Parameter: **take**
